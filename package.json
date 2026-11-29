@@ -47,6 +47,11 @@
           "default": "",
           "description": "Default path for importing Obsidian vaults"
         },
+        "obsidianDendronImporter.defaultTargetPath": {
+          "type": "string",
+          "default": "",
+          "description": "Default target path (Dendron vault) where imported notes are written"
+        },
         "obsidianDendronImporter.preserveMetadata": {
           "type": "boolean",
           "default": true,
